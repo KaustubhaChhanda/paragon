@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Outer White Square -->
+  <rect x="0" y="0" width="64" height="64" fill="#FFFFFF" rx="4" />
+  <!-- Inner Red Square -->
+  <rect x="18" y="18" width="28" height="28" fill="#E11D48" rx="2" />
+</svg>

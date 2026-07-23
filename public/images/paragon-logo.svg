@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="500" height="120">
+  <style>
+    .logo-text { font-family: 'Outfit', 'Inter', 'Arial Black', sans-serif; font-weight: 900; font-size: 72px; letter-spacing: 4px; fill: #475569; }
+    .logo-sub { font-family: 'Outfit', 'Inter', sans-serif; font-weight: 600; font-size: 16px; letter-spacing: 12px; fill: #64748B; text-transform: uppercase; }
+    .red-square { fill: #E11D48; }
+    .mask-line { fill: #FFFFFF; }
+  </style>
+
+  <!-- PARAGON Text -->
+  <text x="10" y="72" class="logo-text">PARAGON</text>
+  
+  <!-- Horizontal Center Line Split -->
+  <rect x="0" y="44" width="500" height="5" class="mask-line" />
+
+  <!-- 3 Red Squares inside the letters -->
+  <rect x="85" y="40" width="13" height="13" class="red-square" rx="1" />
+  <rect x="228" y="40" width="13" height="13" class="red-square" rx="1" />
+  <rect x="314" y="40" width="13" height="13" class="red-square" rx="1" />
+
+  <!-- Subtitle: GENERAL CONTRACTING -->
+  <text x="18" y="105" class="logo-sub">GENERAL CONTRACTING</text>
+</svg>
